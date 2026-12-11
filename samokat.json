@@ -1,0 +1,17 @@
+{
+  "client_id": "https://inxhale777.github.io/mcp-client-metadata/samokat.json",
+  "client_name": "Samokat MCP (Antigravity)",
+  "client_uri": "https://inxhale777.github.io/mcp-client-metadata/",
+  "redirect_uris": [
+    "http://127.0.0.1:38471/oauth/callback",
+    "http://localhost:38471/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
